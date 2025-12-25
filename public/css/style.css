@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    padding: 40px;
+}
+
+h2 {
+    text-align: center;
+}
+
+form {
+    background: #ffffff;
+    padding: 20px;
+    width: 350px;
+    margin: auto;
+    border: 1px solid #ccc;
+}
+
+input, select {
+    width: 100%;
+    padding: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+}
+
+p, a {
+    text-align: center;
+}
